@@ -1,3 +1,1 @@
-/* Collez ici les 2 valeurs de votre projet Firebase (entre les guillemets). */
-window.FBCFG={k:'',p:''};
-/* k = apiKey   |   p = projectId */
+window.FBCFG={k:'AIzaSyCtCubzw94FOHnkQ6ll4Z9gDE5jSozvAbs',p:'church-os-938c3'};
